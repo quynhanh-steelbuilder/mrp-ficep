@@ -96,6 +96,7 @@
           <button type="button" data-tab="overview" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Tổng quan</button>
           <button type="button" data-tab="modules" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">14 Phân hệ</button>
           <button type="button" data-tab="evaluation" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Đánh giá &amp; Tích hợp</button>
+          <button type="button" data-tab="bod" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">So sánh &amp; BOD</button>
           <button type="button" data-tab="sources" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Kho PDF (15)</button>
         </nav>
 
@@ -121,6 +122,7 @@
         <button type="button" data-tab="overview" class="nav-tab shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium transition-all">Tổng quan</button>
         <button type="button" data-tab="modules" class="nav-tab shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium transition-all">14 Phân hệ</button>
         <button type="button" data-tab="evaluation" class="nav-tab shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium transition-all">Đánh giá &amp; Tích hợp</button>
+        <button type="button" data-tab="bod" class="nav-tab shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium transition-all">So sánh &amp; BOD</button>
         <button type="button" data-tab="sources" class="nav-tab shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium transition-all">Kho PDF (15)</button>
       </div>
     </div>
@@ -431,6 +433,172 @@
               </span>
             </button>
             <div class="p-3 text-xs text-slate-600 dark:text-slate-300 font-medium">Dây chuyền CNC &amp; Băng tải tự động (Module #9)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: POWERFAB COMPARISON & BOD RECOMMENDATION -->
+    <section id="tab-bod" class="tab-panel hidden space-y-8">
+      <!-- Executive Verdict Banner -->
+      <div class="rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900 to-blue-950 text-white p-6 sm:p-8 border border-slate-800 shadow-lg space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-500/20 text-rose-200 border border-rose-400/30">
+            <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i>
+            KHÔNG THAY THẾ POWERFAB
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-200 border border-amber-400/30">
+            <i data-lucide="git-merge" class="w-3.5 h-3.5"></i>
+            CHỈ BỔ SUNG CÓ ĐIỀU KIỆN
+          </span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+          Khuyến nghị Trình BOD: Tekla PowerFab vs. Steel Projects PLM
+        </h2>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-4xl">
+          Đối chiếu với kiến trúc 3 tầng của <strong class="text-white">Steel Builder Vietnam (SBV)</strong> (Oracle NetSuite + Tekla Structures + Lantek), <strong class="text-white">Tekla PowerFab</strong> là hệ thống MIS/MRP quản trị dự án, dự toán, mua hàng và tồn kho, trong khi <strong class="text-white">Steel Projects PLM</strong> là hệ thống PLM/MES chuyên sâu cho lập trình CNC và vận hành xưởng. Hai phần mềm <strong class="text-white">không thay thế nhau</strong> mà được thiết kế để kết nối qua Open API / chuẩn PNI.
+        </p>
+        <div class="flex flex-wrap gap-3 text-xs pt-1">
+          <a href="https://quynhanh-steelbuilder.github.io/mrp-comparison/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-blue-200 border border-white/15 transition-colors">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>Tham chiếu: Báo cáo MRP SBV</span>
+          </a>
+          <a href="https://developer.tekla.com/steel-projects-plm-and-tekla-powerfab-work-one" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-blue-200 border border-white/15 transition-colors">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>Tekla Open API &amp; Steel Projects</span>
+          </a>
+          <a href="https://help.trimble.com/article/steel-projects-plm-integration-start-here" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-blue-200 border border-white/15 transition-colors">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>Trimble Help: Tích hợp PowerFab</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive 3 BOD Scenarios -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">3 Phương án Trình Ban Giám đốc (BOD)</h3>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Nhấn vào từng phương án để xem phân tích kiến trúc, TCO và rủi ro vận hành</p>
+          </div>
+          <span class="text-xs font-medium text-blue-600 dark:text-blue-400 inline-flex items-center gap-1">
+            <i data-lucide="mouse-pointer-click" class="w-3.5 h-3.5"></i> Chọn phương án
+          </span>
+        </div>
+        <div id="bodScenarioGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        <div id="bodScenarioDetail" class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 p-5 text-sm"></div>
+      </div>
+
+      <!-- Head-to-Head Comparison Table -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Bảng Đối chiếu Chuyên sâu theo Nhu cầu SBV</h3>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Đặt trong bối cảnh SBV đang sử dụng Oracle NetSuite, Tekla Structures, Tekla PowerFab và Lantek</p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <th class="py-3 px-4">Tiêu chí quản trị</th>
+                <th class="py-3 px-4">Tekla PowerFab (Đang dùng)</th>
+                <th class="py-3 px-4">Steel Projects PLM (FICEP)</th>
+                <th class="py-3 px-4">Tác động với SBV</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900 dark:text-white">Định vị cốt lõi</td>
+                <td class="py-3 px-4">MIS / MRP toàn diện từ dự thầu đến giao hàng</td>
+                <td class="py-3 px-4">PLM / MES chuyên sâu lập trình CNC &amp; xưởng</td>
+                <td class="py-3 px-4"><span class="px-2 py-0.5 rounded bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-medium text-xs">Khác tầng nghiệp vụ</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900 dark:text-white">Dự toán, Mua hàng &amp; Giá thành</td>
+                <td class="py-3 px-4">Đầy đủ Estimating, Requisition/PO, Inventory Costing, WIP</td>
+                <td class="py-3 px-4">Không có Estimating/PO; thiếu tài liệu #6 Inventory trong Drive</td>
+                <td class="py-3 px-4"><span class="px-2 py-0.5 rounded bg-rose-50 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300 font-medium text-xs">Không thể thay PowerFab</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900 dark:text-white">Tekla &amp; Lantek</td>
+                <td class="py-3 px-4">Cùng hãng Trimble/Tekla; bản 2026i kết nối trực tiếp Lantek</td>
+                <td class="py-3 px-4">Đọc tốt Tekla XML/IFC; tự làm Plate &amp; Section Nesting</td>
+                <td class="py-3 px-4"><span class="px-2 py-0.5 rounded bg-amber-50 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 font-medium text-xs">Dễ trùng lặp Lantek</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900 dark:text-white">CNC &amp; Băng tải tự động</td>
+                <td class="py-3 px-4">Hỗ trợ Peddinghaus, Ficep, Voortman ở mức tiêu chuẩn</td>
+                <td class="py-3 px-4">Rất mạnh: WinCN (FICEP), DSTV+, băng tải tự động, Virtual Workshop</td>
+                <td class="py-3 px-4"><span class="px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 font-medium text-xs">Lợi thế lớn nếu dùng FICEP</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900 dark:text-white">Di động xưởng &amp; Công trường</td>
+                <td class="py-3 px-4">PowerFab Go trên trình duyệt, chấm công đa nhân công</td>
+                <td class="py-3 px-4">Android Workshop Assistant (Offline, QR từ xưởng tới lắp dựng)</td>
+                <td class="py-3 px-4"><span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium text-xs">SP mạnh Offline &amp; iOS vắng</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900 dark:text-white">Tích hợp NetSuite &amp; TCO</td>
+                <td class="py-3 px-4">Kết nối trực tiếp qua Open API (.NET / REST)</td>
+                <td class="py-3 px-4">Dùng chuẩn PNI; ERP lớn phải phát triển riêng theo báo giá</td>
+                <td class="py-3 px-4"><span class="px-2 py-0.5 rounded bg-amber-50 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 font-medium text-xs">Thêm SP = tăng TCO &amp; lớp nối</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Interactive BOD Readiness Checklist -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Checklist 4 Điều kiện Trước khi Trình BOD Phê duyệt Bổ sung</h3>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Đánh dấu các hạng mục đã xác minh để đo mức độ sẵn sàng trình hồ sơ</p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span id="bodCheckCount" class="text-xs font-bold px-2.5 py-1 rounded-full bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300">0 / 4 đã xác minh</span>
+          </div>
+        </div>
+        <div class="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+          <div id="bodCheckBar" class="h-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <div id="bodChecklist" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+
+      <!-- Vendor Demo Questions Box -->
+      <div class="rounded-2xl bg-slate-50 dark:bg-slate-900/80 p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <div class="p-1.5 rounded-lg bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-400">
+              <i data-lucide="help-circle" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">Câu hỏi cần làm rõ với NCC khi Demo</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Dùng để chất vấn trực tiếp FICEP / Steel Projects trên dữ liệu thật của SBV</p>
+            </div>
+          </div>
+          <button type="button" id="copyQuestionsBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition-colors shrink-0">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span id="copyQuestionsText">Sao chép danh sách</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+          <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+            <strong class="text-slate-900 dark:text-white">1. Đồng bộ PowerFab &amp; Lantek:</strong> Demo trực tiếp luồng đẩy Work Order / Cut List từ PowerFab sang Steel Projects và trả trạng thái cắt + tồn kho ngược lại (tránh nhập 2 lần). Nếu giữ Lantek cho thép tấm thì bỏ Module #5 được không?
+          </div>
+          <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+            <strong class="text-slate-900 dark:text-white">2. Tương thích dàn máy CNC hiện hữu:</strong> Liệt kê cụ thể các dòng máy CNC tại xưởng SBV (FICEP và hãng khác) xem máy nào dùng WinCN/DSTV+ sẵn, máy nào phải viết post-processor riêng và chi phí phát sinh?
+          </div>
+          <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+            <strong class="text-slate-900 dark:text-white">3. Phân hệ #6 (Inventory) &amp; NetSuite:</strong> Steel Projects quản lý tồn kho/đề-xê như thế nào và kết nối với Oracle NetSuite (tốn phí custom interface bao nhiêu)?
+          </div>
+          <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+            <strong class="text-slate-900 dark:text-white">4. Tiếng Việt &amp; App Android xưởng:</strong> Workshop Assistant có giao diện tiếng Việt cho công nhân quét QR không? Có chạy được trên iOS/trình duyệt không hay bắt buộc mua thiết bị Android?
+          </div>
+          <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+            <strong class="text-slate-900 dark:text-white">5. Khóa kỳ &amp; Cảnh báo giao trễ:</strong> Hệ thống có cơ chế tự động đẩy cảnh báo trễ hạn và khóa sổ sản lượng theo kỳ (không cho sửa ngược dữ liệu đã chốt) không?
+          </div>
+          <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+            <strong class="text-slate-900 dark:text-white">6. TCO 5 năm &amp; Hỗ trợ tại VN:</strong> Báo giá trọn gói (license từng module, phí SMART hàng năm, đào tạo tại xưởng) và SLA hỗ trợ kỹ thuật theo múi giờ Việt Nam từ văn phòng Malaysia?
           </div>
         </div>
       </div>
@@ -923,11 +1091,53 @@
       { src: 'data:image/jpeg;base64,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', tag: 'Module #10–12', title: 'Android Workshop Assistant', desc: 'Giao diện di động quét QR/Barcode tại trạm tay, bãi xuất hàng & công trường.' }
     ];
 
+    const BOD_SCENARIOS = [
+      {
+        id: 'A',
+        badge: 'KHÔNG KHUYẾN NGHỊ',
+        badgeClass: 'bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-300',
+        title: 'Phương án A: Thay thế Tekla PowerFab',
+        sub: 'Cắt PowerFab, chỉ dùng Steel Projects PLM',
+        verdict: 'Không nên trình duyệt. Steel Projects PLM thiếu hoàn toàn phân hệ Dự toán (Estimating), Mua hàng (Requisition/PO) và Giá thành/Tồn kho (WIP). Cắt PowerFab sẽ làm đứt gãy dữ liệu tài chính đầu vào cho Oracle NetSuite.',
+        pros: ['Giảm chi phí license Tekla PowerFab', 'Tập trung sâu vào điều khiển CNC & xưởng'],
+        cons: ['Mất toàn bộ quy trình mua hàng & quản trị giá thành thép', 'Thiếu dữ liệu Inventory chi tiết (Drive thiếu Module #6)', 'Phát sinh chi phí phát triển API riêng kết nối NetSuite']
+      },
+      {
+        id: 'B',
+        badge: 'DUYỆT CÓ ĐIỀU KIỆN',
+        badgeClass: 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300',
+        title: 'Phương án B: Chạy song song PowerFab + SP',
+        sub: 'PowerFab làm MRP · Steel Projects làm MES/CNC',
+        verdict: 'Chỉ nên phê duyệt nếu xưởng SBV có tỷ trọng máy CNC FICEP & băng tải tự động cao, hoặc cần hồ sơ truy xuất GUID/ZIP phức tạp. Cả Trimble & Steel Projects đều hỗ trợ tích hợp sẵn qua Open API / PNI.',
+        pros: ['Khai thác thế mạnh tối ưu nhất của cả 2 hệ thống', 'Tự động đồng bộ Cut List, tồn kho và tiến độ cắt qua Open API'],
+        cons: ['Tăng mạnh Tổng chi phí 5 năm (TCO) cho 2 hệ thống', 'Kiến trúc 4 lớp (NetSuite ↔ PowerFab ↔ SP ↔ CNC) phức tạp', 'Trùng lặp chức năng Plate Nesting với Lantek đang có']
+      },
+      {
+        id: 'C',
+        badge: 'ƯU TIÊN THỰC HIỆN',
+        badgeClass: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300',
+        title: 'Phương án C: Giữ & Tối ưu PowerFab',
+        sub: 'Tập trung PowerFab + Lantek + NetSuite',
+        verdict: 'Khuyến nghị ưu tiên trước cho BOD. Các bài toán trọng yếu của SBV (cảnh báo giao trễ, khóa kỳ báo cáo, Budget vs Actual, tích hợp NetSuite, tiếng Việt cho tổ đội) nằm ở quy trình và lớp MRP — việc mua thêm SP không tự giải quyết được.',
+        pros: ['Không phát sinh chi phí bản quyền & tích hợp phần mềm mới', 'Giữ gọn kiến trúc 3 tầng đã hoạch định của SBV', 'Tập trung nguồn lực xử lý triệt để dữ liệu đầu vào & NetSuite'],
+        cons: ['Chưa có bộ hậu xử lý WinCN chuyên sâu như FICEP gốc', 'Theo dõi lắp dựng công trường phụ thuộc PowerFab Go']
+      }
+    ];
+
+    const BOD_CHECKS = [
+      { id: 'c1', title: 'Kiểm kê tỷ trọng máy FICEP & băng tải', desc: 'Xác định số lượng máy CNC FICEP và nhu cầu điều khiển băng tải tự động thực tế tại xưởng SBV.' },
+      { id: 'c2', title: 'Làm rõ phần trùng lặp với Lantek', desc: 'Đánh giá xem Module #5 (Plate Nesting) có cần mua không khi SBV đã vận hành Lantek.' },
+      { id: 'c3', title: 'Xác minh tiếng Việt & SLA tại Việt Nam', desc: 'Kiểm tra giao diện tiếng Việt trên Android Workshop Assistant và cam kết hỗ trợ từ chi nhánh Malaysia.' },
+      { id: 'c4', title: 'Chốt báo giá TCO 5 năm & Open API', desc: 'Yêu cầu báo giá chi tiết theo module, phí bảo trì SMART hàng năm và chi phí tích hợp với PowerFab.' }
+    ];
+
     // State
     let activeTab = 'overview';
     let activeCat = 'all';
     let activePipelineIdx = 0;
     let radarInstance = null;
+    let activeBodScenario = 'C';
+    let bodChecked = {};
 
     // Theme handling
     function initTheme() {
@@ -1309,8 +1519,140 @@
       zoomScale = 1;
     }
 
+    // BOD Comparison & Checklist
+    function renderBodScenarios() {
+      const grid = document.getElementById('bodScenarioGrid');
+      const detail = document.getElementById('bodScenarioDetail');
+      if (!grid || !detail) return;
+
+      grid.innerHTML = BOD_SCENARIOS.map(sc => {
+        const active = sc.id === activeBodScenario;
+        return `
+          <button type="button" data-scid="${sc.id}" class="bod-sc-btn text-left p-4 rounded-xl border transition-all ${
+            active
+              ? 'bg-blue-50/90 dark:bg-blue-950/50 border-blue-500 ring-1 ring-blue-500 shadow-sm'
+              : 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 hover:border-blue-300 dark:hover:border-blue-700'
+          }">
+            <span class="inline-block px-2 py-0.5 rounded-md text-[10px] font-bold mb-2 ${sc.badgeClass}">${sc.badge}</span>
+            <div class="font-bold text-sm text-slate-900 dark:text-white">${sc.title}</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${sc.sub}</div>
+          </button>
+        `;
+      }).join('');
+
+      const cur = BOD_SCENARIOS.find(x => x.id === activeBodScenario) || BOD_SCENARIOS[2];
+      detail.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${cur.badgeClass}">${cur.badge}</span>
+            <h4 class="font-bold text-base text-slate-900 dark:text-white">${cur.title}</h4>
+          </div>
+          <p class="text-slate-700 dark:text-slate-200 leading-relaxed">${cur.verdict}</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+            <div class="p-3.5 rounded-lg bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-900/50 space-y-1.5">
+              <div class="font-bold text-xs text-emerald-700 dark:text-emerald-400 uppercase">Ưu điểm</div>
+              <ul class="space-y-1 text-xs text-slate-700 dark:text-slate-300">
+                ${cur.pros.map(p => `<li>• ${p}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="p-3.5 rounded-lg bg-rose-50/70 dark:bg-rose-950/30 border border-rose-200/70 dark:border-rose-900/50 space-y-1.5">
+              <div class="font-bold text-xs text-rose-700 dark:text-rose-400 uppercase">Rủi ro &amp; Chi phí</div>
+              <ul class="space-y-1 text-xs text-slate-700 dark:text-slate-300">
+                ${cur.cons.map(c => `<li>• ${c}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        </div>
+      `;
+
+      grid.querySelectorAll('.bod-sc-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeBodScenario = btn.dataset.scid;
+          renderBodScenarios();
+        });
+      });
+    }
+
+    function renderBodChecklist() {
+      const box = document.getElementById('bodChecklist');
+      const countEl = document.getElementById('bodCheckCount');
+      const barEl = document.getElementById('bodCheckBar');
+      if (!box || !countEl || !barEl) return;
+
+      const done = BOD_CHECKS.filter(c => bodChecked[c.id]).length;
+      countEl.textContent = `${done} / ${BOD_CHECKS.length} đã xác minh`;
+      barEl.style.width = `${Math.round((done / BOD_CHECKS.length) * 100)}%`;
+
+      box.innerHTML = BOD_CHECKS.map(c => {
+        const checked = !!bodChecked[c.id];
+        return `
+          <label class="flex items-start gap-3 p-3.5 rounded-xl border cursor-pointer transition-all ${
+            checked
+              ? 'bg-emerald-50/60 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-800'
+              : 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 hover:border-blue-300'
+          }">
+            <input type="checkbox" data-cid="${c.id}" ${checked ? 'checked' : ''} class="bod-chk mt-1 w-4 h-4 rounded text-blue-600 focus:ring-blue-500" />
+            <div class="space-y-0.5">
+              <div class="font-semibold text-sm text-slate-900 dark:text-white ${checked ? 'line-through opacity-75' : ''}">${c.title}</div>
+              <p class="text-xs text-slate-500 dark:text-slate-400">${c.desc}</p>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      box.querySelectorAll('.bod-chk').forEach(inp => {
+        inp.addEventListener('change', () => {
+          bodChecked[inp.dataset.cid] = inp.checked;
+          renderBodChecklist();
+        });
+      });
+    }
+
     // Init
     window.addEventListener('DOMContentLoaded', () => {
+      renderBodScenarios();
+      renderBodChecklist();
+
+      const copyBtn = document.getElementById('copyQuestionsBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const text = [
+            'CÂU HỎI LÀM RÕ VỚI NCC (STEEL PROJECTS PLM) KHI DEMO:',
+            '1. Đồng bộ PowerFab & Lantek: Demo trực tiếp luồng Work Order / Cut List từ PowerFab sang Steel Projects và trả trạng thái cắt + tồn kho ngược lại. Nếu giữ Lantek cho thép tấm thì có bỏ Module #5 được không?',
+            '2. Tương thích dàn máy CNC: Đối chiếu từng máy CNC tại xưởng SBV (FICEP và hãng khác) xem máy nào có WinCN/DSTV+ sẵn, máy nào cần viết post-processor riêng và chi phí?',
+            '3. Phân hệ #6 (Inventory) & NetSuite: Làm rõ nghiệp vụ quản lý kho/đề-xê (#6) và chi phí phát triển giao diện kết nối với Oracle NetSuite.',
+            '4. Tiếng Việt & App Android: Workshop Assistant có tiếng Việt cho tổ đội quét QR không? Có hỗ trợ iOS/web không hay bắt buộc Android?',
+            '5. Khóa kỳ & Cảnh báo trễ: Có tự động đẩy cảnh báo giao trễ và khóa sổ sản lượng theo kỳ không?',
+            '6. TCO 5 năm & SLA tại VN: Báo giá chi tiết theo module, phí bảo trì SMART hàng năm, chi phí đào tạo on-site và SLA hỗ trợ từ văn phòng Malaysia.'
+          ].join('\n');
+          const done = () => {
+            const lbl = document.getElementById('copyQuestionsText');
+            if (lbl) {
+              lbl.textContent = 'Đã sao chép!';
+              setTimeout(() => { lbl.textContent = 'Sao chép danh sách'; }, 2000);
+            }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done).catch(() => {
+              const ta = document.createElement('textarea');
+              ta.value = text;
+              document.body.appendChild(ta);
+              ta.select();
+              try { document.execCommand('copy'); } catch (e) {}
+              document.body.removeChild(ta);
+              done();
+            });
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            done();
+          }
+        });
+      }
       renderOverviewGallery();
       initTheme();
       renderPipeline();
